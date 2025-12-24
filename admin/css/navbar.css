@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+.navbar {
+    background: #111;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(255, 255, 0);
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 0 8px;
+    padding: 6px 12px;
+}
+
+.menu a:hover {
+    background: yellow;
+    border-radius: 4px;
+}
+
+.logout {
+    background: red;
+    border-radius: 4px;
+}
