@@ -73,7 +73,7 @@ $data = mysqli_query($conn,
 </head>
 
 <body>
-
+<?php include 'navbar.php' ?>
 <h2>Sub Category Management</h2>
 
 <!-- ADD / UPDATE FORM -->
